@@ -30,4 +30,14 @@ public class GlobalExceptionHandler {
                         "message", exception.getMessage()
                 ));
     }
+    @ExceptionHandler(InvalidRefreshTokenException.class)
+    public ResponseEntity<Map<String, String>> handleInvalidRefreshToken(
+            InvalidRefreshTokenException exception
+    ){
+        return ResponseEntity
+                .status(HttpStatus.UNAUTHORIZED)
+                .body(Map.of(
+                        "message", exception.getMessage()
+                ));
+    }
 }

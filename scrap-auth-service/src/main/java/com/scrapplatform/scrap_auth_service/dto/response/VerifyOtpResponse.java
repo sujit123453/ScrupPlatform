@@ -1,3 +1,10 @@
 package com.scrapplatform.scrap_auth_service.dto.response;
 
-public record VerifyOtpResponse (String message){}
+public record VerifyOtpResponse (
+        String userId,
+        String role,
+        String accessToken,
+        String refreshToken,
+        String tokenType,
+        long expiresIn
+){}
