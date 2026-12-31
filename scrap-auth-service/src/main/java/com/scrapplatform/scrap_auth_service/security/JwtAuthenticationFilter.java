@@ -43,7 +43,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
                 Role role = Role.valueOf(roleValue);
 
                 var authorities = List.of(
-                        new SimpleGrantedAuthority("Role_" + role.name())
+                        new SimpleGrantedAuthority("ROLE_" + role.name())
                 );
 
                 var authentication =
